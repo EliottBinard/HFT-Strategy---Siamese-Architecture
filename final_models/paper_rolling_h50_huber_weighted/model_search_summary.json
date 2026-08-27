@@ -1,0 +1,67 @@
+{
+  "search_type": "feature_search",
+  "best_feature_set": "lob",
+  "best_checkpoint_path": "/content/drive/MyDrive/SiameseRuns/paper_rolling_h50_lob_aapl_amzn_goog_weighted_huber/best_model.pt",
+  "best_validation_metrics": {
+    "mae": 0.025313065387308598,
+    "mse": 0.001563267281744629,
+    "r2": 0.0035596132278442384,
+    "ros2": 0.0035596111152453756
+  },
+  "best_test_metrics": {
+    "mae": 0.02072568628937006,
+    "mse": 0.0008888132695574313,
+    "r2": 0.007283705472946167,
+    "ros2": 0.007283727473413548
+  },
+  "candidates": [
+    {
+      "feature_set": "lob",
+      "validation_metrics": {
+        "mae": 0.025313065387308598,
+        "mse": 0.001563267281744629,
+        "r2": 0.0035596132278442384,
+        "ros2": 0.0035596111152453756
+      },
+      "test_metrics": {
+        "mae": 0.02072568628937006,
+        "mse": 0.0008888132695574313,
+        "r2": 0.007283705472946167,
+        "ros2": 0.007283727473413548
+      },
+      "metadata": {
+        "sampling_mode": "event",
+        "split_strategy": "paper_rolling",
+        "dataset_count": 3,
+        "tickers": [
+          "AAPL",
+          "AMZN",
+          "GOOG"
+        ],
+        "train_count": 255549,
+        "val_count": 51109,
+        "test_count": 51110
+      },
+      "timing": {
+        "total_seconds": 960.9714759690005,
+        "total_minutes": 16.01619126615001
+      },
+      "horizon": 50,
+      "hyperparameters": {
+        "learning_rate": 0.0001,
+        "weight_decay": 0.001,
+        "batch_size": 256,
+        "hidden_dim": 64,
+        "inception_channels": 16,
+        "dropout": 0.1,
+        "standardize_inputs": false,
+        "log_volume_inputs": false
+      },
+      "training_loss": {
+        "name": "weighted_huber",
+        "weighting_scope": "ticker"
+      },
+      "checkpoint_path": "/content/drive/MyDrive/SiameseRuns/paper_rolling_h50_lob_aapl_amzn_goog_weighted_huber/lob_model.pt"
+    }
+  ]
+}

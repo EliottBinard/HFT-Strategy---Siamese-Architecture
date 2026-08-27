@@ -1,0 +1,44 @@
+{
+  "best_feature_set": "lob",
+  "best_checkpoint_path": "artifacts_lob/best_model.pt",
+  "best_validation_metrics": {
+    "mae": 0.007092314772307873,
+    "mse": 0.0001601233088877052,
+    "r2": 5.5730342864990234e-05,
+    "ros2": 5.579685727385986e-05
+  },
+  "best_test_metrics": {
+    "mae": 0.006346403155475855,
+    "mse": 0.00013297787518240511,
+    "r2": -0.0003571510314941406,
+    "ros2": -0.00035709171893127944
+  },
+  "candidates": [
+    {
+      "feature_set": "lob",
+      "checkpoint_path": "artifacts_lob/lob_model.pt",
+      "validation_metrics": {
+        "mae": 0.007092314772307873,
+        "mse": 0.0001601233088877052,
+        "r2": 5.5730342864990234e-05,
+        "ros2": 5.579685727385986e-05
+      },
+      "test_metrics": {
+        "mae": 0.006346403155475855,
+        "mse": 0.00013297787518240511,
+        "r2": -0.0003571510314941406,
+        "ros2": -0.00035709171893127944
+      },
+      "metadata": {
+        "sampling_mode": "event",
+        "train_count": 280232,
+        "val_count": 60049,
+        "test_count": 60051
+      },
+      "timing": {
+        "total_seconds": 191.07401441399998,
+        "total_minutes": 3.1845669068999998
+      }
+    }
+  ]
+}

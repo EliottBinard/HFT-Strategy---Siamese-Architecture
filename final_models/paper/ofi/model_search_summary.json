@@ -1,0 +1,44 @@
+{
+  "best_feature_set": "ofi",
+  "best_checkpoint_path": "artifacts_ofi/best_model.pt",
+  "best_validation_metrics": {
+    "mae": 0.007091683801263571,
+    "mse": 0.00016013492131605744,
+    "r2": -1.6808509826660156e-05,
+    "ros2": -1.672088231008395e-05
+  },
+  "best_test_metrics": {
+    "mae": 0.0063463980332016945,
+    "mse": 0.00013298333215061575,
+    "r2": -0.0003981590270996094,
+    "ros2": -0.00039814303548535435
+  },
+  "candidates": [
+    {
+      "feature_set": "ofi",
+      "checkpoint_path": "artifacts_ofi/ofi_model.pt",
+      "validation_metrics": {
+        "mae": 0.007091683801263571,
+        "mse": 0.00016013492131605744,
+        "r2": -1.6808509826660156e-05,
+        "ros2": -1.672088231008395e-05
+      },
+      "test_metrics": {
+        "mae": 0.0063463980332016945,
+        "mse": 0.00013298333215061575,
+        "r2": -0.0003981590270996094,
+        "ros2": -0.00039814303548535435
+      },
+      "metadata": {
+        "sampling_mode": "event",
+        "train_count": 280231,
+        "val_count": 60049,
+        "test_count": 60051
+      },
+      "timing": {
+        "total_seconds": 371.77212592700016,
+        "total_minutes": 6.196202098783336
+      }
+    }
+  ]
+}

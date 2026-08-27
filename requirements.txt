@@ -1,0 +1,16 @@
+# Core modeling and backtesting dependencies.
+hftbacktest==2.4.4
+matplotlib==3.10.8
+numpy==2.2.6
+pandas==3.0.2
+scikit-learn==1.8.0
+torch==2.11.0
+tqdm==4.67.3
+
+# Used by Bayesian model search / optimization utilities.
+optuna==4.8.0
+
+# Supporting packages used by data utilities.
+aiohttp
+certifi
+numba

@@ -1,0 +1,23 @@
+# Virtual Environment (The most important one)
+venv/
+.venv/
+env/
+
+# PyCharm IDE settings
+.idea/
+
+# Python bytecode (compiled files)
+**/__pycache__/
+*.pyc
+
+# Environment variables (to keep passwords/keys safe)
+.env
+
+Data
+models/
+
+mm
+
+data_to_clean
+
+presentation_siamese_lobster_summary
