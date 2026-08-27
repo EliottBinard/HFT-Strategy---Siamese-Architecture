@@ -265,11 +265,11 @@ standalone predictor.
 
 Baseline Avellaneda-Stoikov without alpha:
 
-![Avellaneda-Stoikov baseline dashboard](mm/results_backtest/as_nasdaq_20260510_134453/plots/dashboard.png)
+![Avellaneda-Stoikov baseline dashboard](figures/dashboard_nasdaq.png)
 
 Avellaneda-Stoikov with the narrow-search Siamese alpha:
 
-![Avellaneda-Stoikov with Siamese alpha dashboard](mm/results_backtest/as_nasdaq_narrow_search_20260510_144338/plots/dashboard.png)
+![Avellaneda-Stoikov with Siamese alpha dashboard](figures/dashboard_narrow_search.png)
 
 ## Interpretation
 
